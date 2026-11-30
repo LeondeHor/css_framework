@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сравнительный анализ популярных CSS-фреймворков: Bootstrap, Tailwind CSS, Bulma, Foundation и Chota.">
   <title>Сравнение — CSS Frameworks Guide</title>
   <link rel="stylesheet" href="https://unpkg.com/chota@latest">
   <link rel="stylesheet" href="css/custom.css">
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav container">
+    <nav class="nav container" aria-label="Основная навигация">
       <div class="nav-left">
         <a class="brand" href="index.html"><strong>CSS-Guide</strong></a>
-        <button class="button clear nav-toggle" id="burger-btn" aria-label="Открыть меню">☰</button>
+        <button type="button" class="button clear nav-toggle" id="burger-btn" aria-label="Открыть меню" aria-expanded="false">☰</button>
       </div>
       <div class="nav-right" id="nav-menu">
         <a href="index.html">Главная</a>
@@ -33,11 +34,22 @@
       <main class="col-12 col-8-desktop">
         <section class="card content-card">
           <h1>Сравнительный анализ фреймворков</h1>
-          <section class="card content-card"> 
-          <img src="img/comparison-banner.png" alt="Инфографика сравнения размеров CSS-фреймворков" class="responsive-img" style="margin-bottom: 2rem;">
-  
-          <p>В данной таблице приведено сопоставление ключевых характеристик пяти рассмотренных нами технологий для облегчения выбора инструмента под ваш следующий проект.</p>
-          
+          <p>На этой странице собраны ключевые характеристики пяти рассмотренных CSS-библиотек, которые помогут выбрать подходящий инструмент под задачи проекта.</p>
+
+          <figure class="chart-figure">
+            <img src="img/comparison-banner.svg"
+                 srcset="img/comparison-banner.svg 480w, img/comparison-banner.svg 800w"
+                 sizes="(max-width: 767px) 100vw, 800px"
+                 width="800"
+                 height="450"
+                 alt="Инфографика сравнения веса CSS-фреймворков в сжатии GZIP"
+                 title="Сравнение веса популярных CSS-фреймворков"
+                 class="responsive-img"
+                 loading="lazy">
+            <figcaption>Рис. 1. Сравнение размера сборок популярных CSS-фреймворков (GZIP)</figcaption>
+          </figure>
+
+          <h2>Сводная таблица характеристик</h2>
           <div class="table-wrapper mt-2">
             <table class="striped">
               <caption>Таблица характеристик популярных CSS-фреймворков</caption>
@@ -89,24 +101,30 @@
               </tbody>
             </table>
           </div>
-          <p class="mt-2"><strong>Вывод:</strong> Если нужен быстрый старт — берите Bootstrap или Bulma. Для сложных кастомных интерфейсов — Tailwind. Для минималистичных проектов — Chota.</p>
+
+          <p class="mt-2"><strong>Вывод:</strong> для быстрого старта подходят Bootstrap или Bulma, для уникального кастомного дизайна — Tailwind CSS, а для легких и быстрых проектов без лишних зависимостей — Chota.</p>
         </section>
       </main>
-      
+
       <aside class="col-12 col-4-desktop">
         <div class="card sidebar-card mb-2">
           <h3>Навигация по базе</h3>
-          <ul class="is-unstyled">
-            <li><a href="bootstrap.html" class="button full-width outline mb-1">Обзор Bootstrap</a></li>
-            <li><a href="tailwind.html" class="button full-width outline mb-1">Обзор Tailwind</a></li>
-            <li><a href="chota.html" class="button full-width outline">Обзор Chota</a></li>
-          </ul>
+          <nav aria-label="Навигация по обзорам фреймворков">
+            <ul class="is-unstyled">
+              <li><a href="bootstrap.html" class="button full-width outline mb-1">Обзор Bootstrap</a></li>
+              <li><a href="tailwind.html" class="button full-width outline mb-1">Обзор Tailwind</a></li>
+              <li><a href="bulma.html" class="button full-width outline mb-1">Обзор Bulma</a></li>
+              <li><a href="foundation.html" class="button full-width outline mb-1">Обзор Foundation</a></li>
+              <li><a href="chota.html" class="button full-width outline">Обзор Chota</a></li>
+            </ul>
+          </nav>
         </div>
+
         <div class="card sidebar-card">
           <h3>Подписка на обновления</h3>
-          <form id="subscribe-form">
+          <form id="subscribe-form" action="#" method="post">
             <label for="sub-email">Ваш Email:</label>
-            <input type="email" id="sub-email" placeholder="name@example.com" required class="mb-1">
+            <input type="email" id="sub-email" name="email" placeholder="name@example.com" required class="mb-1">
             <button type="submit" class="button primary full-width">Подписаться</button>
           </form>
         </div>
@@ -117,7 +135,7 @@
   <footer class="site-footer">
     <div class="container text-center">
       <p>&copy; 2026 Учебный проект «CSS-фреймворки». Все права защищены.</p>
-      <p><a href="contacts.html">Связаться с автором</a></p>
+      <p><a href="contacts.html">Связаться с автором</a> | <a href="https://github.com/leondehor/css_framework">GitHub проекта</a></p>
     </div>
   </footer>
   <script src="js/main.js"></script>
