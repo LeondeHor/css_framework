@@ -102,3 +102,28 @@ body {
 .mb-1 { margin-bottom: 0.5rem; }
 .mb-2 { margin-bottom: 1rem; }
 .mt-2 { margin-top: 1rem; }
+
+
+.chart-figure {
+  margin: 1.5rem 0 2rem;
+}
+
+.chart-figure figcaption {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #64748b;
+  margin-top: 0.6rem;
+}
+
+.contact-address {
+  font-style: normal;
+}
+
+.form-status {
+  margin-top: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius);
+  background-color: #dcfce7;
+  color: #166534;
+  font-size: 0.95rem;
+}
